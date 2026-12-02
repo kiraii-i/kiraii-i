@@ -16,8 +16,17 @@ I'm currently building my knowledge of reactor systems, plasma physics, magnetic
 
 
   </td>
-    <td valign="top" width="50%" style="border:none;">
 
+
+ <br>
+ 
+</table>
+
+---
+<table border="0" style="border:none;">
+  <tr>
+    <td valign="top" width="65%" style="border:none;">
+     
 ## My Skills
 
 - Embedded Systems & Robotics
@@ -25,12 +34,18 @@ I'm currently building my knowledge of reactor systems, plasma physics, magnetic
 - Nuclear Engineering (currently learning)
 - Nuclear I&C
 - Fusion Energy & Plasma Physics (currently learning)
+
+  </td>
+    <td valign="top" width="50%" style="border:none;">
+
+## Languages and Tools
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue) ![Numpy](https://img.shields.io/badge/Numpy-777BB4?style=for-the-badge&logo=numpy&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white&logoSize=auto) ![]() ![]() 
  <br>
  
 </table>
 
 ---
-## 💻 Languages and Tools:
+## Languages and Tools
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue) ![Numpy](https://img.shields.io/badge/Numpy-777BB4?style=for-the-badge&logo=numpy&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white&logoSize=auto) ![]() ![]() 
 
 
