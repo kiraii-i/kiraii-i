@@ -10,7 +10,7 @@
     <td valign="top" width="65%" style="border:none;">
      
 ---
-# 👤 About Me 
+# About Me 
 
 ### I'm a Mechatronics Engineer with an intrest in Nuclear Engineering.
 I'm currently building my knowledge of reactor systems, plasma physics, magnetic confinement, and fusion energy.
@@ -19,7 +19,7 @@ I'm currently building my knowledge of reactor systems, plasma physics, magnetic
   </td>
     <td valign="top" width="50%" style="border:none;">
 
-## 🛠️ My Skills
+## My Skills
 
 - Embedded Systems & Robotics
 - Control Systems & Automation
