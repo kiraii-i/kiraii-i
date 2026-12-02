@@ -9,7 +9,6 @@
   <tr>
     <td valign="top" width="65%" style="border:none;">
      
----
 # About Me 
 
 ### I'm a Mechatronics Engineer with an intrest in Nuclear Engineering.
