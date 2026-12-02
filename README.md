@@ -12,8 +12,8 @@
 ---
 # 👤 About Me 
 
-### I am a dedicated learner and enthusiast in **Reverse Engineering** and **Cybersecurity** 🛡️.
-Eager to absorb knowledge 💡, I enjoy diving into new tech and using it to solve practical problems 🌐. Additionally, I am a fervent participant in **Capture The Flag (CTF)** competitions 🏁.
+### I'm a Mechatronics Engineer with an intrest in Nuclear Engineering.
+I'm currently building my knowledge of reactor systems, plasma physics, magnetic confinement, and fusion energy.
 
 
   </td>
@@ -21,28 +21,18 @@ Eager to absorb knowledge 💡, I enjoy diving into new tech and using it to sol
 
 ## 🛠️ My Skills
 
-- Reverse Engineering
-- Malware Analysis
-- Cybersecurity
-- CTFs
-- Problem Solving
+- Embedded Systems & Robotics
+- Control Systems & Automation
+- Nuclear Engineering (currently learning)
+- Nuclear I&C
+- Fusion Energy & Plasma Physics (currently learning)
  <br>
  
 </table>
 
-
-<blockquote>
-  <h3 align="center"><em>I Am the All-Range Atomic... who lurks in the shadows to hunt the shadows.</em></h3>
-</blockquote>
-
----
-### 🌐 Social:
-[![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=for-the-badge&logo=Twitter&logoColor=white)](https://twitter.com/kiraii_i) 
-
 ---
 ## 💻 Languages and Tools:
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
----
 ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![Godot Engine](https://img.shields.io/badge/GODOT-%23FFFFFF.svg?style=for-the-badge&logo=godot-engine)
 
 ---
