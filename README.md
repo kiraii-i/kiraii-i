@@ -5,21 +5,18 @@
 </p>
 
 
-<table border="0" style="border:none;">
+<table border="100%" style="border:none;">
   <tr>
-    <td valign="top" width="65%" style="border:none;">
+    <td valign="top" width="100%" style="border:none;">
+      
+  ## About Me        
+  ### I'm a Mechatronics Engineer with an intrest in Nuclear Engineering.
+  I'm currently building my knowledge of reactor systems, plasma physics, magnetic confinement, and fusion energy.
      
-# About Me 
-
-### I'm a Mechatronics Engineer with an intrest in Nuclear Engineering.
-I'm currently building my knowledge of reactor systems, plasma physics, magnetic confinement, and fusion energy.
-
-
-  </td>
-
-
- <br>
- 
+   <br>
+     
+   </td>
+ </tr>
 </table>
 
 ---
