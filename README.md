@@ -1,6 +1,40 @@
-## Hello, my name is Eyad `AKA` kiraii <img src="https://github.com/darshanr27/darshanr27/blob/master/Assets/Hi.gif" width="22px">
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=VT323&color=%235DD090&size=30&duration=3000&center=true&lines=“I+think,+therefore+I+am";Check+out+kiraii-i.github.io)](https://kiraii-i.github.io/main)
-- nothing...
+<p align="center">
+  <a href="https://github.com/kiraii_i">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&pause=1000&center=true&width=435&lines=Hi+%F0%9F%91%8B%2C+I'm+Eyad;Welcome+to+my+GitHub" alt="Typing SVG"/>
+  </a>
+</p>
+
+
+<table border="0" style="border:none;">
+  <tr>
+    <td valign="top" width="65%" style="border:none;">
+     
+---
+# 👤 About Me 
+
+### I am a dedicated learner and enthusiast in **Reverse Engineering** and **Cybersecurity** 🛡️.
+Eager to absorb knowledge 💡, I enjoy diving into new tech and using it to solve practical problems 🌐. Additionally, I am a fervent participant in **Capture The Flag (CTF)** competitions 🏁.
+
+
+  </td>
+    <td valign="top" width="50%" style="border:none;">
+
+## 🛠️ My Skills
+
+- Reverse Engineering
+- Malware Analysis
+- Cybersecurity
+- CTFs
+- Problem Solving
+ <br>
+ 
+</table>
+
+
+<blockquote>
+  <h3 align="center"><em>I Am the All-Range Atomic... who lurks in the shadows to hunt the shadows.</em></h3>
+</blockquote>
+
 ---
 ### 🌐 Social:
 [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=for-the-badge&logo=Twitter&logoColor=white)](https://twitter.com/kiraii_i) 
@@ -11,21 +45,9 @@
 ---
 ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![Godot Engine](https://img.shields.io/badge/GODOT-%23FFFFFF.svg?style=for-the-badge&logo=godot-engine)
 
-### 📊 GitHub Stats:
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=kiraii-i)
-
-[![GitHub Streak](https://streak-stats.demolab.com/?user=kiraii-i&theme=noctis_minimus)](https://git.io/streak-stats)
-
-![Stats](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=kiraii-i)
-### 🏆 GitHub Trophies:
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-<img width=800 src="https://github-profile-trophy.vercel.app/?username=kiraii-i&column=8&theme=darkhub&no-frame=true&no-bg=true"/>
-</a>
-
 ---
  [![](https://visitcount.itsvg.in/api?id=kiraii-i&icon=2&color=12)](https://visitcount.itsvg.in)
  <a href="https://github.com/kiraii-i?tab=followers">
          <img alt="followers" title="Follow me on Github" src="https://custom-icon-badges.demolab.com/github/followers/kiraii-i?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=person-add&label=Follow&logoColor=white"/></a>
       <a href="https://github.com/kiraii-i?tab=repositories&sort=stargazers">
          <img alt="total stars" title="Total stars on GitHub" src="https://custom-icon-badges.demolab.com/github/stars/kiraii-i?color=55960c&style=for-the-badge&labelColor=488207&logo=star"/></a>
-  *If you liked my profile, you can Star ⭐ the repo and if you want to use this template you can Fork it and can use.*
